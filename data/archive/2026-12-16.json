@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T02:25:43.927128+09:00",
-  "generated_kst": "2026-12-16 02:25",
+  "generated_at": "2026-12-16T19:29:05.726884+09:00",
+  "generated_kst": "2026-12-16 19:29",
   "today": "2026-12-16",
   "imminent_days": 14,
   "totals": {
@@ -924,6 +924,12 @@
       "posted": "2026-12-11"
     },
     {
+      "title": "한국문학세상, ‘2027 신춘문예’ 내년 1월 작품 공모 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UMWpzVEhjQVN0VU1YS0NCX0FtYmtQdjJiR0Q5MXlyMlJlbngwWkpIWDdSZTFpdW1Ha3pIT0ZlR2JwSWpPMUtvSXRsT0RVeThYTW9SY3FZNC1hSFludmstaHE4QV91X2RGaUgtajdfXzE0aFM0aUZ3elBFVng?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-08"
+    },
+    {
       "title": "김임선 작가 장편소설 『흰소』로 제4회 연세-박은관 문학상 수상 - 교수신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtaFRFNmNfNlhUZmRKUWVVdFpPOUktNjNPcnNlWlhHWXZiTUJnTjRDMmFiNVl0QTNmTzlibzF0cnRXb1hqTmphQVZHa09VU2xNeWtZMU8zZk1NM2xCOGtCNy1hNG9PZ28?oc=5",
       "topic": "장편소설 공모",
@@ -948,10 +954,28 @@
       "posted": "2026-11-30"
     },
     {
+      "title": "\"AI 어디까지 허용하나\"…'창작 윤리' 시험대 오른 신춘문예 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZRDd4ZFNIUWNBNUc0LTNnY2FMWjZiX2x6OEZxQU5MNU1kbElCZmxDLTR5cklaM0p5U0R3Y3FTbmFNdjJCei1JWmFiay1qNXJlQnVxUDZfYnUta1HSAWBBVV95cUxNUFpsWTFOTnJialRmeWxCSVVtQmR0djVNUlJhM2N2SUZyYnBHUDJqSndUTmJIdGxVSmZCRzdWMVRVb3VQMEpqQ0tMYVh0cFduemg0VHY5VnhranBYTF9IRkc?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-11-25"
+    },
+    {
+      "title": "“이 소설, 정말 당신이 썼나요?”···AI 사용 확인에 면접까지, 달라진 신춘문예 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oMzYtekMwNEdyQkZYelJPeHlXUzRzUVQ0ZzZzVGU2amt6eXlWbVdqZUdtVmwxalZMTHR5Vk9zX2JCdno3eFNWNFAxRVBTRXlQZHY5OGZfMUotdw?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-11-24"
+    },
+    {
       "title": "[알림]2027 경상일보 신춘문예 공모 - 경상일보",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yeno5bU45U211UzdKdG1RTDQyRk1WUFJVWmdUSjhYMFByekl6bG5NT01FZkctbHVsOVMwVDlPSzJkaENxaHJfblVqNExiY041RE4xWnFGTFJ0ZGlwSDJianR4R21Nem1Oa0dTVw?oc=5",
       "topic": "신춘문예 공고",
       "posted": "2026-11-23"
+    },
+    {
+      "title": "[알립니다] 2027 신춘문예 공모 내달 2일까지… 저작권 정책 달라집니다 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vaGlZN0x3c0lORW1WcXJ3ZTNGT0tBQWxUQnF2N0JuRlo2MDNEdjh4QUN0ekh4dkEwOWxRcDd4b0xieGNoSHpCSHF0a0J1WEZBX3VuYkM5ZkhJVVdNUlZUZkltVnpiZG9UZm5ZNGFB?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-11-22"
     }
   ],
   "feeds": [
@@ -967,7 +991,7 @@
       "name": "[뉴스] 신춘문예 공고",
       "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 2,
+      "count": 6,
       "error": null
     },
     {
