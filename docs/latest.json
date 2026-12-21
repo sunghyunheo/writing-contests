@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T11:42:00.602004+09:00",
-  "generated_kst": "2026-12-20 11:42",
-  "today": "2026-12-20",
+  "generated_at": "2026-12-21T11:57:38.160973+09:00",
+  "generated_kst": "2026-12-21 11:57",
+  "today": "2026-12-21",
   "imminent_days": 14,
   "totals": {
     "all": 15,
@@ -29,7 +29,7 @@
           "checked": "2026-09-03",
           "origin": "curated",
           "status": "open",
-          "dday": 16,
+          "dday": 15,
           "evidence": "직접 확인"
         },
         {
@@ -367,7 +367,7 @@
     },
     {
       "title": "전국으로 다시 문 연 전북도민일보 신춘문예…2천여 편에 담긴 등단의 꿈 - 전북도민일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pb2JoYlRZampSZy14YUNUMGMyUkFQbW9OZDZsaHNBakVrYkJxb09sbzl0dnVreGtkamNfeWdtMHI3S3h6SGFISjlVbVZGcUR2ZzBCVng3Q0dDOFNzTExUQmxkVldFZFd0bEVj?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUxXbG0xWlM5TzhGZ2RNZHRDbVQ4VkxrN21XSFFiQkZuM0ZXamlyTjVsaTgxeEZ5ZkZrUHVBa2JMV0Fqb1ZPaVJXR2V1VTlDMEEwLVZzNDM1ZEhKa3Y1bS1pVW1aZ1VxSVpGQWlBaUdMUE16ejZMRVpaRDRuSVRYOGFvM1ltalk?oc=5",
       "topic": "신춘문예 공고",
       "posted": "2026-12-17"
     },
@@ -456,7 +456,13 @@
       "posted": "2026-12-08"
     },
     {
-      "title": "네이버웹툰-문피아, ‘2026 지상최대 웹소설 공모전’ 수상작 발표…1만 편 이상 몰리며 흥행 l NAVER Corp. - Navercorp",
+      "title": "투데이신문, 제12회 직장인 신춘문예 작품 공모 - 투데이신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50cFBMS2ppcEktNlZONFJaNkwzVGt1bTcyQzhWVTZRektrWEx3eXJQMFB0Z3UxdTdILUNfV1FHV2pEbGRTX1hlU1RudWQxbHZLd1NIVjBRNk9ZNTdhN2U2R2ZjaE9kbzJfVXVz0gFvQVVfeXFMTTZlTEdJazI3eFl0N0g3RHl6enh1RlBVTVN6MDJnblo4NUVrdjY0SVNNWnBpUTl1VU1YbXNibF9nUlpQT3FHM05JX2JIaEdFTVZBZmhaYzBLd2ZtaGNWQWRneGJEYlhWa2VKUWhGcDZn?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-07"
+    },
+    {
+      "title": "네이버웹툰-문피아, ‘2026 지상최대 웹소설 공모전’ 수상작 발표…1만 편 이상 몰리며 흥행 l NAVER Corp. - NAVERCorp.",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxU2ZRRGJRNHhRQzg4QzZXVUZwWEZyclNqOUFfS2dwVzF0cWE1X3FTZXpYRFdNbzZZam9IQmpkdmRZa2pwRFpiNVB2ZS16bG1RREdmeVNVVlBuYXpUc1NmeHJETzlYRW5Obk5qVWRSUGRZVjVZQ2c?oc=5",
       "topic": "웹소설 공모전",
       "posted": "2026-12-06"
@@ -472,12 +478,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnU29wUktyVTFZN1FsVnBxWTU1cGRXYTVza1d2R2dPeTczLUFVVGxpOXZDT2lxOHRPOUlBOTI5UW9DVUpOVE1yeDZVcHFSNy1KUkJGQlRzbHFvWFh4TDBjcm56SG02MG9qRVE?oc=5",
       "topic": "신인문학상",
       "posted": "2026-11-30"
-    },
-    {
-      "title": "[알림]2027 경상일보 신춘문예 공모 - 경상일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yeno5bU45U211UzdKdG1RTDQyRk1WUFJVWmdUSjhYMFByekl6bG5NT01FZkctbHVsOVMwVDlPSzJkaENxaHJfblVqNExiY041RE4xWnFGTFJ0ZGlwSDJianR4R21Nem1Oa0dTVw?oc=5",
-      "topic": "신춘문예 공고",
-      "posted": "2026-11-23"
     }
   ],
   "feeds": [
