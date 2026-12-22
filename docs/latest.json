@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T11:57:38.160973+09:00",
-  "generated_kst": "2026-12-21 11:57",
-  "today": "2026-12-21",
+  "generated_at": "2026-12-22T13:42:36.061653+09:00",
+  "generated_kst": "2026-12-22 13:42",
+  "today": "2026-12-22",
   "imminent_days": 14,
   "totals": {
     "all": 15,
     "open": 1,
-    "imminent": 0,
+    "imminent": 1,
     "pending": 14,
     "unknown": 0
   },
@@ -28,8 +28,8 @@
           "source": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202602240031",
           "checked": "2026-09-03",
           "origin": "curated",
-          "status": "open",
-          "dday": 15,
+          "status": "imminent",
+          "dday": 14,
           "evidence": "직접 확인"
         },
         {
@@ -273,7 +273,7 @@
       ],
       "counts": {
         "open": 1,
-        "imminent": 0,
+        "imminent": 1,
         "total": 15
       }
     },
@@ -372,12 +372,6 @@
       "posted": "2026-12-17"
     },
     {
-      "title": "신춘문예 응모작 급증으로 AI 기준 신설···우리대학 내 공모전도 활용 여부 논의 - 이대학보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sc2hKZVNyZXVHVF9KSHdtZlFhbGlJNTZHQklrR2ZlX0lSSlZjNVlacUtuOUtKQVNoLXJTRlJMOThvb1NpWVVCS2VaaWFxQ19SZUFwei03MU5pNFVjQmQzVUFzR1pqQTNiWUHSAW5BVV95cUxNbzJyT2RDel9VU2ttaVdjOFA1Skl3ZDEtaVRVLTlwZTF6aUV6S2g2TWVsLXNKZi1wSDlVNDlROWhxMDhFQXBUMW8tQmZKeFoyd2ZUOGJwZFkwU2dlV0o3SnVnczc3TXBnTjB0aEhfUQ?oc=5",
-      "topic": "신춘문예 공고",
-      "posted": "2026-12-15"
-    },
-    {
       "title": "2026 대한민국 SF판타지 웹소설 공모전 시상…송탄 작가 대상 - 전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yMG5NTXh4cHFnUEVIc1FNMUpIR0IwWjVzcF9KOHRHaFJPX1A3Y0lCMG1nOGpwUHRUZFhHYU5lRzU0ZlgzRjBmaUIzaklxZw?oc=5",
       "topic": "웹소설 공모전",
@@ -394,6 +388,12 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55RjhieTZmMkRJUWszb0xoNEpCY1F6SDY0RloxQ3l3ZXMxd29ZM2lWdTJYdks4cmctWHB3amRTcDgxTVVoOGRvTzJnOGxNZ2lZZDdEVzhWTHhZRU9OS1loRTFMNUtOQzNv?oc=5",
       "topic": "시나리오 공모전",
       "posted": "2026-12-12"
+    },
+    {
+      "title": "LG유플러스, 6G 시나리오 공모전 2관왕 달성 - 더나은미래",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hVE1UbXRWUkZoRlBLNjBQelZad05HTjVwbHpVdVdrNTBFQnUxQXM5ck9TOHNvc3dIZVFqcjhHcDJxNnRtMkhjdmk3WURIZXpuekE?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
     },
     {
       "title": "LG유플러스, 6G 서비스 시나리오 공모전 2관왕 - 전자신문",
@@ -444,12 +444,6 @@
       "posted": "2026-12-11"
     },
     {
-      "title": "LG유플러스, 6G 서비스 시나리오 공모전 대상·우수상 2관왕 - 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fdlhDcmoyYlp6eXo1OW9aVUwxRFNCWVp2cXhFc25kLThNQklXQzEwY3c2OU5iUjMtUUJPZXdXUzNDODFSX2dyag?oc=5",
-      "topic": "시나리오 공모전",
-      "posted": "2026-12-11"
-    },
-    {
       "title": "김임선 작가 장편소설 『흰소』로 제4회 연세-박은관 문학상 수상 - 교수신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtaFRFNmNfNlhUZmRKUWVVdFpPOUktNjNPcnNlWlhHWXZiTUJnTjRDMmFiNVl0QTNmTzlibzF0cnRXb1hqTmphQVZHa09VU2xNeWtZMU8zZk1NM2xCOGtCNy1hNG9PZ28?oc=5",
       "topic": "장편소설 공모",
@@ -492,7 +486,7 @@
       "name": "[뉴스] 신춘문예 공고",
       "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
