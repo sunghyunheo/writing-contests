@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T13:42:36.061653+09:00",
-  "generated_kst": "2026-12-22 13:42",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T12:54:07.738323+09:00",
+  "generated_kst": "2026-12-23 12:54",
+  "today": "2026-12-23",
   "imminent_days": 14,
   "totals": {
     "all": 15,
@@ -29,7 +29,7 @@
           "checked": "2026-09-03",
           "origin": "curated",
           "status": "imminent",
-          "dday": 14,
+          "dday": 13,
           "evidence": "직접 확인"
         },
         {
@@ -360,6 +360,12 @@
   ],
   "news": [
     {
+      "title": "네이버 웹소설, 로판 장르 신설 - thepowernews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnBZXy15WEc0c3JWd2xKbkltd3BZUndybk1WX1A0Q2xCV0doWUNQQnhvTU4zWmhjX1hZWWRhbUdkM1JsTnpGanVXMlB6VHdkZDBXUFJPQ1NWdjdQc3FOZ2FPckh1VGVkY1Z5ekNRM1BBR3pPaW1BeHdiR3dLR2h5bF93?oc=5",
+      "topic": "웹소설 공모전",
+      "posted": "2026-12-22"
+    },
+    {
       "title": "한국엔터테인먼트교육학회, 청소년 영화·게임 시나리오 공모 - https://www.newsphere.kr/",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jcjF2RjRZQmtPaDNHYVplOWtMZkxacXJmNmJoVWI0RG1tUllWX3ZucEY4Zy10LXJ6ZjdKY255TGRCc1ZtOWtIZzFWWkNWV0E1elEtbnc3YXF4V2ItTFhhMzNITUliOWlG?oc=5",
       "topic": "시나리오 공모전",
@@ -367,9 +373,15 @@
     },
     {
       "title": "전국으로 다시 문 연 전북도민일보 신춘문예…2천여 편에 담긴 등단의 꿈 - 전북도민일보",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUxXbG0xWlM5TzhGZ2RNZHRDbVQ4VkxrN21XSFFiQkZuM0ZXamlyTjVsaTgxeEZ5ZkZrUHVBa2JMV0Fqb1ZPaVJXR2V1VTlDMEEwLVZzNDM1ZEhKa3Y1bS1pVW1aZ1VxSVpGQWlBaUdMUE16ejZMRVpaRDRuSVRYOGFvM1ltalk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pb2JoYlRZampSZy14YUNUMGMyUkFQbW9OZDZsaHNBakVrYkJxb09sbzl0dnVreGtkamNfeWdtMHI3S3h6SGFISjlVbVZGcUR2ZzBCVng3Q0dDOFNzTExUQmxkVldFZFd0bEVj?oc=5",
       "topic": "신춘문예 공고",
       "posted": "2026-12-17"
+    },
+    {
+      "title": "신춘문예 응모작 급증으로 AI 기준 신설···우리대학 내 공모전도 활용 여부 논의 - 이대학보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sc2hKZVNyZXVHVF9KSHdtZlFhbGlJNTZHQklrR2ZlX0lSSlZjNVlacUtuOUtKQVNoLXJTRlJMOThvb1NpWVVCS2VaaWFxQ19SZUFwei03MU5pNFVjQmQzVUFzR1pqQTNiWUHSAW5BVV95cUxNbzJyT2RDel9VU2ttaVdjOFA1Skl3ZDEtaVRVLTlwZTF6aUV6S2g2TWVsLXNKZi1wSDlVNDlROWhxMDhFQXBUMW8tQmZKeFoyd2ZUOGJwZFkwU2dlV0o3SnVnczc3TXBnTjB0aEhfUQ?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-15"
     },
     {
       "title": "2026 대한민국 SF판타지 웹소설 공모전 시상…송탄 작가 대상 - 전자신문",
@@ -444,16 +456,16 @@
       "posted": "2026-12-11"
     },
     {
+      "title": "한국문학세상, ‘2027 신춘문예’ 내년 1월 작품 공모 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UMWpzVEhjQVN0VU1YS0NCX0FtYmtQdjJiR0Q5MXlyMlJlbngwWkpIWDdSZTFpdW1Ha3pIT0ZlR2JwSWpPMUtvSXRsT0RVeThYTW9SY3FZNC1hSFludmstaHE4QV91X2RGaUgtajdfXzE0aFM0aUZ3elBFVng?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-08"
+    },
+    {
       "title": "김임선 작가 장편소설 『흰소』로 제4회 연세-박은관 문학상 수상 - 교수신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtaFRFNmNfNlhUZmRKUWVVdFpPOUktNjNPcnNlWlhHWXZiTUJnTjRDMmFiNVl0QTNmTzlibzF0cnRXb1hqTmphQVZHa09VU2xNeWtZMU8zZk1NM2xCOGtCNy1hNG9PZ28?oc=5",
       "topic": "장편소설 공모",
       "posted": "2026-12-08"
-    },
-    {
-      "title": "투데이신문, 제12회 직장인 신춘문예 작품 공모 - 투데이신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50cFBMS2ppcEktNlZONFJaNkwzVGt1bTcyQzhWVTZRektrWEx3eXJQMFB0Z3UxdTdILUNfV1FHV2pEbGRTX1hlU1RudWQxbHZLd1NIVjBRNk9ZNTdhN2U2R2ZjaE9kbzJfVXVz0gFvQVVfeXFMTTZlTEdJazI3eFl0N0g3RHl6enh1RlBVTVN6MDJnblo4NUVrdjY0SVNNWnBpUTl1VU1YbXNibF9nUlpQT3FHM05JX2JIaEdFTVZBZmhaYzBLd2ZtaGNWQWRneGJEYlhWa2VKUWhGcDZn?oc=5",
-      "topic": "신춘문예 공고",
-      "posted": "2026-12-07"
     },
     {
       "title": "네이버웹툰-문피아, ‘2026 지상최대 웹소설 공모전’ 수상작 발표…1만 편 이상 몰리며 흥행 l NAVER Corp. - NAVERCorp.",
@@ -466,6 +478,12 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yaEJCTlZNZURncW9jVlRPTGg5NE4tTTJVSnY3TGlvUFFvdFAxZ3B1OHBrODgtY2xhLWhRaGhCalg2WXF0eUZjQkdINC1UdmdnV1M0?oc=5",
       "topic": "웹소설 공모전",
       "posted": "2026-12-05"
+    },
+    {
+      "title": "불교문인 등용문 ‘2027 불교신문 신춘문예’ 공모 마감 - 불교신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlU3daQTdTV0lObDFhVVFsZjg5TnpjN1kwbU9OemsxYml2RFplQlQ1OXBtYXQzN1ZaZ3gzNlVVZThrRHhfU1N5c05XMk90WU1Pb2k0b1ZOeVVVYW5JWjA3V2FxcVBGUkVJ0gFsQVVfeXFMUE1ieW5rYmtkZmpKWlBfUVVSYjExd2NIM2I0MEo0NFExS0FEa0hpWFRTMGFQcHQtTzgzSnFGM0RaVFRyT1BjUkgwMUtkSTlOdFBKNGdBN1YyS0dvbUpGcDZsNjdHek9rTHBOUi1L?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-11-30"
     },
     {
       "title": "아시아서석문학상·신인상 등 전남광주 문학잔치 풍성 - 광주타임즈",
@@ -486,7 +504,7 @@
       "name": "[뉴스] 신춘문예 공고",
       "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "error": null
     },
     {
@@ -507,7 +525,7 @@
       "name": "[뉴스] 웹소설 공모전",
       "url": "https://news.google.com/rss/search?q=%EC%9B%B9%EC%86%8C%EC%84%A4+%EA%B3%B5%EB%AA%A8%EC%A0%84&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
