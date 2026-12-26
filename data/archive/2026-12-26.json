@@ -1,0 +1,515 @@
+{
+  "generated_at": "2026-12-26T12:41:35.831248+09:00",
+  "generated_kst": "2026-12-26 12:41",
+  "today": "2026-12-26",
+  "imminent_days": 14,
+  "totals": {
+    "all": 15,
+    "open": 1,
+    "imminent": 1,
+    "pending": 14,
+    "unknown": 0
+  },
+  "categories": [
+    {
+      "id": "newspaper",
+      "label": "신춘문예",
+      "items": [
+        {
+          "name": "상상인 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "상상인",
+          "url": "https://sangsangin.contestkorea.com/guideline/guideline.php",
+          "deadline": "2027-01-05",
+          "deadline_note": "오후 6시 마감",
+          "window": "",
+          "prize": "부문별 200만원",
+          "note": "",
+          "source": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202602240031",
+          "checked": "2026-09-03",
+          "origin": "curated",
+          "status": "imminent",
+          "dday": 10,
+          "evidence": "직접 확인"
+        },
+        {
+          "name": "강원일보 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "강원일보",
+          "url": "https://www.kwnews.co.kr/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "경향신문 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "경향신문",
+          "url": "https://www.khan.co.kr/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "농민신문 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "농민신문",
+          "url": "https://www.nongmin.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "동아일보 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "동아일보",
+          "url": "https://www.donga.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 초 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기. 2027년 공고는 2026년 11월 초 이후 게시된다.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "매일신문 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "매일신문",
+          "url": "https://www.imaeil.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "문화일보 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "문화일보",
+          "url": "https://www.munhwa.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "부산일보 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "부산일보",
+          "url": "https://www.busan.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "불교신문 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "불교신문",
+          "url": "https://www.ibulgyo.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "서울신문 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "서울신문",
+          "url": "https://www.seoul.co.kr/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "세계일보 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "세계일보",
+          "url": "https://www.segye.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "전북일보 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "전북일보",
+          "url": "https://www.jjan.kr/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "조선일보 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "조선일보",
+          "url": "https://www.chosun.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 초 공고 · 12월 초~중순 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기. 2027년 공고는 2026년 11월 초 이후 게시된다.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "한국경제 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "한국경제신문",
+          "url": "https://www.hankyung.com/",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "전년 기준 시기. 장편소설 부문이 따로 있는 해가 있다.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        },
+        {
+          "name": "한국일보 신춘문예 (2027)",
+          "category": "newspaper",
+          "host": "한국일보",
+          "url": "https://company.hankookilbo.com/business/sub1_2.aspx",
+          "deadline": null,
+          "deadline_note": "",
+          "window": "11월 초 공고 · 12월 초 마감 · 1월 1일 발표",
+          "prize": "",
+          "note": "직전 회차(2026년 발표)는 12월 1일 마감이었다.",
+          "source": "",
+          "checked": "",
+          "origin": "curated",
+          "status": "pending",
+          "dday": null,
+          "evidence": ""
+        }
+      ],
+      "counts": {
+        "open": 1,
+        "imminent": 1,
+        "total": 15
+      }
+    },
+    {
+      "id": "debut",
+      "label": "신인문학상 · 등단",
+      "items": [],
+      "counts": {
+        "open": 0,
+        "imminent": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "prize",
+      "label": "문학상 · 장편공모",
+      "items": [],
+      "counts": {
+        "open": 0,
+        "imminent": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "webnovel",
+      "label": "웹소설 · 장르문학",
+      "items": [],
+      "counts": {
+        "open": 0,
+        "imminent": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "script",
+      "label": "시나리오 · 희곡",
+      "items": [],
+      "counts": {
+        "open": 0,
+        "imminent": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "essay",
+      "label": "에세이 · 논픽션",
+      "items": [],
+      "counts": {
+        "open": 0,
+        "imminent": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "poem",
+      "label": "시 · 시조",
+      "items": [],
+      "counts": {
+        "open": 0,
+        "imminent": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "amateur",
+      "label": "백일장 · 독후감 · 학생부",
+      "items": [],
+      "counts": {
+        "open": 0,
+        "imminent": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "etc",
+      "label": "그 밖의 공모전",
+      "items": [],
+      "counts": {
+        "open": 0,
+        "imminent": 0,
+        "total": 0
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "2020 미래사회 시나리오 공모전 시상식 - 서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZVzlFVGd5djBENVJwYzlFTFhycmlQU2NLVDhZZmdvVEl5dVd0THFvM004RkdPR1VoN1g4TmtPZ0ViM3NIcHpMaGhKcWxBR2JGc0F0N3poa1k4cXF5cWU5bllRY2dSejNhWUdpYjlCTV9GeDJ1dVV3YVdldw?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-25"
+    },
+    {
+      "title": "시나리오공모전 - 더나은미래",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNTc0RUtnYkdOWVI4dkdMXzNlMEJRX3gtZjJ4bEt2RE1FSF9ua1JUb1dMWGZZcV9CNEhXdHFnbnkxTnRxNThlanViMmtLaEdCaWROaTdMa0NtczY2N0dXRlVyVzRZS00wTWdMZkpQN2ZjLVlBS3h4X1IwQW1WNEpHZTZiMDlfQllHUDRMRjl2NkVzVHdGVHoyeXVNS04wNDVVWEpj?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-24"
+    },
+    {
+      "title": "네이버 웹소설, 로판 장르 신설 - thepowernews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnBZXy15WEc0c3JWd2xKbkltd3BZUndybk1WX1A0Q2xCV0doWUNQQnhvTU4zWmhjX1hZWWRhbUdkM1JsTnpGanVXMlB6VHdkZDBXUFJPQ1NWdjdQc3FOZ2FPckh1VGVkY1Z5ekNRM1BBR3pPaW1BeHdiR3dLR2h5bF93?oc=5",
+      "topic": "웹소설 공모전",
+      "posted": "2026-12-22"
+    },
+    {
+      "title": "2026 대한민국 SF판타지 웹소설 공모전 시상…송탄 작가 대상 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yMG5NTXh4cHFnUEVIc1FNMUpIR0IwWjVzcF9KOHRHaFJPX1A3Y0lCMG1nOGpwUHRUZFhHYU5lRzU0ZlgzRjBmaUIzaklxZw?oc=5",
+      "topic": "웹소설 공모전",
+      "posted": "2026-12-14"
+    },
+    {
+      "title": "독거노인 돕고 치매 환자 실종 방지…LGU+, 6G 시나리오 공모전 2관왕 - 시사플러스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUM3MyM3ZxQjdISmNkcDhzTHhIYUZKc3FrSlVfMzNPTWNsMnRXd25qMTgxZVp1WFBkLUh2SllsZHpjQ1FUbHJ0WldEcVZJSHhpUVF3bEZRMDVyaGtjakYtRW05bUVSTEl1b0xhYTRkY9IBc0FVX3lxTE1RWml6a25FWHk0T21OeG9VaUIyZXY2RldBUFR6aWVndXBMOWxGTnJtZnFNM3dtTTROaFNGaUlkazRiRlJfdGFaYXJHS0k0Zk56V0JzUjJjbERjTEp5b2VJeU52dHFsRGswS2cwSmxBWlFUOXc?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-13"
+    },
+    {
+      "title": "LG유플러스, 6G 시나리오 공모전서 '생활 안전 서비스'로 대상 수상 - 테크월드",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55RjhieTZmMkRJUWszb0xoNEpCY1F6SDY0RloxQ3l3ZXMxd29ZM2lWdTJYdks4cmctWHB3amRTcDgxTVVoOGRvTzJnOGxNZ2lZZDdEVzhWTHhZRU9OS1loRTFMNUtOQzNv?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-12"
+    },
+    {
+      "title": "LG유플러스, 6G 서비스 시나리오 공모전 2관왕 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyS0Z5eUVVeU1abHNNM1BqbWx2SWRqWDJHcUhlMkVpNkFfZ1VOTUUzZ0trUVVFVFNWbHAxNHVxSG1pR0c2LVdyVTM2aVFfQQ?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LG유플러스, 과기부 '6G 서비스 시나리오 공모전' 대상·우수상 - 스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9laVk5U3RKUmR4bUprUWVkQzRnNkIzOU1uVjZQQlB5Zk5NOTFaY1hDQXU3bHNHSXRhUExLdjNwd2pYcmFNbTVPVEFUd0pGR1BCN2tSeWFNdUlaYUhCanRGUkI4ajE5UWJVTWQ4OXNmeU40YnfSAXdBVV95cUxNS3hpYzVkdTQ4RHNjanRjRms3SGJyMmpQLUZrWnAzQ1VoRjVvRVFnRDE4Y3lYcmVLUG5wVkNoZE1PeF82VEVhWjRFM3J4QVhSWkk2SGxWUi1NSlFjM3NJaW81WmRpLUdhZGVVSm1XWm1VWEcwaGZNYw?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LG유플, 6G 시나리오 공모전 2관왕…독거 노인·치매 환자 안전 지킨다 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MMTkxWThna21MZTdrZGRnZWxJb2JaMjhCQmE5Szg4N2ZJaHhtU2FvTGNaU2Rmb3g3YTNqYW5IVkdzaE14Q0xweGJCY05rbmh1U2NqVQ?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "[통신 풍향계] LGU+ '6G 서비스 시나리오 공모전' 2관왕-'플러스 위크' 운영·방미통위 '정보무결성 강화 국제 컨퍼런스' 개최·코바코 '한·중 광고 데이터 신뢰성 세미나'·ETRI '도약 프로그램'으로 중소기업 기술난제 해결 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JRkFRcWNram9NaEJ3QlY4RzdSckdUVklBXzQtbzd4NDlsMXQtRzRjckx2Ui1YVGF0TVF5V29CSm5NZnRJRzZ5Rk54UXVqLW15dmt6bmhXS2JZN09laUUyV0tmbFMzNHhqWGJoUHowMNIBc0FVX3lxTE1xcEdvT3VMelVCS2FpbDJUZE1aRXJ4OFJ3ZkUtX3JqRElOcmh5ekN3NHdzbGVWSGVEX2FKQjROMV9nbm5tY0xQaDdpRGhaQ2gtZTlTWTlpWmkyZzc0WWdtN3UzZkxSaHpkUmpEQ1I3V3ZucEk?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LGU+, 6G 시나리오 공모전 2관왕 달성·연말 ‘플러스 위크’ 운영 - 여성소비자신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40M2xuVFVCMDJFMUFSZW5wQnZpSUZ3MnlVeEtlTFhhSTQzZklKcjNfMGUyZWFtU2VaLV84eXRRR2VNMUx2WUpjQVRlTndBX1k1LTNIamxucUtacG96Q3lNQXRzV0lSR0E?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LG유플러스, 6G 서비스 시나리오 공모전서 대상·우수상 석권 - Korea IT Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwMEJ0ZVFrTU5lQzVCRkF2bnBQODRMTk00Q1Nrb1p6ckt2ZnBZU1dIR0UycGdRdXlwTlJnYVREWVN5TlZZcjk4aS1RaVB4dDdaNlBQSXVIemNMMnM3M21JWFhWU3d4bVVYRjZtcVdnUVo?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LG유플러스, 과기정통부 '6G 시나리오 공모전' 대상·우수상 석권 - 비즈니스플러스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hY0VGZi1fMWdDcGRoMHZldVFNTTkwV0xvc2tKbmMxTDVQTlI3NFlDcm40S1VhNHFIV09LQTRaeU10VWxUZk1sdzRZYnhUYVBkbkZ5cy1DSHVWR0pUVXUzalRBN3dOMmRpTXphUEdmOA?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LG유플러스, 6G 서비스 시나리오 공모전 2관왕...11월 '안전' 관심도 2배 상승 - 빅데이터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82NDBuWjdnMGoydFp3WFZVSWN2WWllZTV2c2dCMl9SZDRUblNaWmtzYnplaVV4SXFUSnVuczJGNzJpN2JTM0tfTE9OTTlZNUp2c2JJRmZMakNseWRvZXN0SENBaXZGX1I3ZWdQdmdwalAyc1ZtNnRZOUJxMFU?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "김임선 작가 장편소설 『흰소』로 제4회 연세-박은관 문학상 수상 - 교수신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtaFRFNmNfNlhUZmRKUWVVdFpPOUktNjNPcnNlWlhHWXZiTUJnTjRDMmFiNVl0QTNmTzlibzF0cnRXb1hqTmphQVZHa09VU2xNeWtZMU8zZk1NM2xCOGtCNy1hNG9PZ28?oc=5",
+      "topic": "장편소설 공모",
+      "posted": "2026-12-08"
+    },
+    {
+      "title": "네이버웹툰-문피아, ‘2026 지상최대 웹소설 공모전’ 수상작 발표…1만 편 이상 몰리며 흥행 l NAVER Corp. - NAVERCorp.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxU2ZRRGJRNHhRQzg4QzZXVUZwWEZyclNqOUFfS2dwVzF0cWE1X3FTZXpYRFdNbzZZam9IQmpkdmRZa2pwRFpiNVB2ZS16bG1RREdmeVNVVlBuYXpUc1NmeHJETzlYRW5Obk5qVWRSUGRZVjVZQ2c?oc=5",
+      "topic": "웹소설 공모전",
+      "posted": "2026-12-06"
+    },
+    {
+      "title": "노벨피아 웹소설 공모전 5,500여 편 응모… 대상에 -한자 학습만화에 빙의- 했다 - 패트론타임스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uN2ZRRjBkLXRoS056UW9BMGNMSjFaVW1nWVpwaGVhSVYtYmhHNTlQbDdnd2NndVJqRXQxZGJESnRCTUZkelUxUXMtMW1RcDFFYk13?oc=5",
+      "topic": "웹소설 공모전",
+      "posted": "2026-12-05"
+    },
+    {
+      "title": "아시아서석문학상·신인상 등 전남광주 문학잔치 풍성 - 광주타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnU29wUktyVTFZN1FsVnBxWTU1cGRXYTVza1d2R2dPeTczLUFVVGxpOXZDT2lxOHRPOUlBOTI5UW9DVUpOVE1yeDZVcHFSNy1KUkJGQlRzbHFvWFh4TDBjcm56SG02MG9qRVE?oc=5",
+      "topic": "신인문학상",
+      "posted": "2026-11-30"
+    }
+  ],
+  "feeds": [
+    {
+      "name": "엽서시문학공모전",
+      "url": "https://ilovecontest.com/bbs/rss.php?bo_table=contest",
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 224"
+    },
+    {
+      "name": "[뉴스] 신춘문예 공고",
+      "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    {
+      "name": "[뉴스] 신인문학상",
+      "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%9D%B8%EB%AC%B8%ED%95%99%EC%83%81+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "name": "[뉴스] 장편소설 공모",
+      "url": "https://news.google.com/rss/search?q=%EC%9E%A5%ED%8E%B8%EC%86%8C%EC%84%A4+%EA%B3%B5%EB%AA%A8+%EB%AC%B8%ED%95%99%EC%83%81&hl=ko&gl=KR&ceid=KR:ko",
+      "ok": true,
+      "count": 1,
+      "error": null
+    },
+    {
+      "name": "[뉴스] 웹소설 공모전",
+      "url": "https://news.google.com/rss/search?q=%EC%9B%B9%EC%86%8C%EC%84%A4+%EA%B3%B5%EB%AA%A8%EC%A0%84&hl=ko&gl=KR&ceid=KR:ko",
+      "ok": true,
+      "count": 4,
+      "error": null
+    },
+    {
+      "name": "[뉴스] 시나리오 공모전",
+      "url": "https://news.google.com/rss/search?q=%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4+%EA%B3%B5%EB%AA%A8%EC%A0%84&hl=ko&gl=KR&ceid=KR:ko",
+      "ok": true,
+      "count": 12,
+      "error": null
+    }
+  ]
+}
