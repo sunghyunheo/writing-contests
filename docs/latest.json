@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T12:41:35.831248+09:00",
-  "generated_kst": "2026-12-26 12:41",
-  "today": "2026-12-26",
+  "generated_at": "2026-12-27T12:13:41.867751+09:00",
+  "generated_kst": "2026-12-27 12:13",
+  "today": "2026-12-27",
   "imminent_days": 14,
   "totals": {
     "all": 15,
@@ -29,7 +29,7 @@
           "checked": "2026-09-03",
           "origin": "curated",
           "status": "imminent",
-          "dday": 10,
+          "dday": 9,
           "evidence": "직접 확인"
         },
         {
@@ -360,16 +360,10 @@
   ],
   "news": [
     {
-      "title": "2020 미래사회 시나리오 공모전 시상식 - 서울Pn",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZVzlFVGd5djBENVJwYzlFTFhycmlQU2NLVDhZZmdvVEl5dVd0THFvM004RkdPR1VoN1g4TmtPZ0ViM3NIcHpMaGhKcWxBR2JGc0F0N3poa1k4cXF5cWU5bllRY2dSejNhWUdpYjlCTV9GeDJ1dVV3YVdldw?oc=5",
-      "topic": "시나리오 공모전",
-      "posted": "2026-12-25"
-    },
-    {
-      "title": "시나리오공모전 - 더나은미래",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNTc0RUtnYkdOWVI4dkdMXzNlMEJRX3gtZjJ4bEt2RE1FSF9ua1JUb1dMWGZZcV9CNEhXdHFnbnkxTnRxNThlanViMmtLaEdCaWROaTdMa0NtczY2N0dXRlVyVzRZS00wTWdMZkpQN2ZjLVlBS3h4X1IwQW1WNEpHZTZiMDlfQllHUDRMRjl2NkVzVHdGVHoyeXVNS04wNDVVWEpj?oc=5",
-      "topic": "시나리오 공모전",
-      "posted": "2026-12-24"
+      "title": "일제가 지워버린 첫 신춘문예 당선작 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4taWpIZGQtQkJQenlrSXNiRFplSUYtX2djbF82QUtBUXNaWXd6V2pULUJkd3JJZUlzWE9CRXlNZDdhUmZYVVRGYWl6V21VWUV6ZFNzT0pLXzZjTGpidzA4MjJyZEtVMl9EaUppVWVxaFg1ZTBfaDMzTnVR?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-27"
     },
     {
       "title": "네이버 웹소설, 로판 장르 신설 - thepowernews.co.kr",
@@ -394,6 +388,12 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55RjhieTZmMkRJUWszb0xoNEpCY1F6SDY0RloxQ3l3ZXMxd29ZM2lWdTJYdks4cmctWHB3amRTcDgxTVVoOGRvTzJnOGxNZ2lZZDdEVzhWTHhZRU9OS1loRTFMNUtOQzNv?oc=5",
       "topic": "시나리오 공모전",
       "posted": "2026-12-12"
+    },
+    {
+      "title": "LG유플러스, 6G 시나리오 공모전 2관왕 달성 - 더나은미래",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hVE1UbXRWUkZoRlBLNjBQelZad05HTjVwbHpVdVdrNTBFQnUxQXM5ck9TOHNvc3dIZVFqcjhHcDJxNnRtMkhjdmk3WURIZXpuekE?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
     },
     {
       "title": "LG유플러스, 6G 서비스 시나리오 공모전 2관왕 - 전자신문",
@@ -426,12 +426,6 @@
       "posted": "2026-12-11"
     },
     {
-      "title": "LG유플러스, 6G 서비스 시나리오 공모전서 대상·우수상 석권 - Korea IT Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwMEJ0ZVFrTU5lQzVCRkF2bnBQODRMTk00Q1Nrb1p6ckt2ZnBZU1dIR0UycGdRdXlwTlJnYVREWVN5TlZZcjk4aS1RaVB4dDdaNlBQSXVIemNMMnM3M21JWFhWU3d4bVVYRjZtcVdnUVo?oc=5",
-      "topic": "시나리오 공모전",
-      "posted": "2026-12-11"
-    },
-    {
       "title": "LG유플러스, 과기정통부 '6G 시나리오 공모전' 대상·우수상 석권 - 비즈니스플러스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hY0VGZi1fMWdDcGRoMHZldVFNTTkwV0xvc2tKbmMxTDVQTlI3NFlDcm40S1VhNHFIV09LQTRaeU10VWxUZk1sdzRZYnhUYVBkbkZ5cy1DSHVWR0pUVXUzalRBN3dOMmRpTXphUEdmOA?oc=5",
       "topic": "시나리오 공모전",
@@ -440,6 +434,18 @@
     {
       "title": "LG유플러스, 6G 서비스 시나리오 공모전 2관왕...11월 '안전' 관심도 2배 상승 - 빅데이터뉴스",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82NDBuWjdnMGoydFp3WFZVSWN2WWllZTV2c2dCMl9SZDRUblNaWmtzYnplaVV4SXFUSnVuczJGNzJpN2JTM0tfTE9OTTlZNUp2c2JJRmZMakNseWRvZXN0SENBaXZGX1I3ZWdQdmdwalAyc1ZtNnRZOUJxMFU?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LG유플러스, 6G 서비스 시나리오 공모전 대상·우수상 2관왕 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fdlhDcmoyYlp6eXo1OW9aVUwxRFNCWVp2cXhFc25kLThNQklXQzEwY3c2OU5iUjMtUUJPZXdXUzNDODFSX2dyag?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LG유플러스, 6G 시나리오 공모전 2관왕…독거노인·치매환자 안전 해법 제시 - 센머니",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeERMWFFCYl9kZ0QwUzFwemxrWE13M0NiME5ER0x6dEhDMDFad0hoMmd1SldMUW1GMkZ1STdtejYtdGxhUncxRXFDdjQyc0tURDB6Tnc0YU9STTloM2xWZEV0bkg4cDF3WVZWcw?oc=5",
       "topic": "시나리오 공모전",
       "posted": "2026-12-11"
     },
@@ -480,7 +486,7 @@
       "name": "[뉴스] 신춘문예 공고",
       "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
