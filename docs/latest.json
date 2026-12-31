@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T12:59:07.947780+09:00",
-  "generated_kst": "2026-12-30 12:59",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T13:09:28.769358+09:00",
+  "generated_kst": "2026-12-31 13:09",
+  "today": "2026-12-31",
   "imminent_days": 14,
   "totals": {
     "all": 15,
@@ -29,7 +29,7 @@
           "checked": "2026-09-03",
           "origin": "curated",
           "status": "imminent",
-          "dday": 6,
+          "dday": 5,
           "evidence": "직접 확인"
         },
         {
@@ -360,22 +360,40 @@
   ],
   "news": [
     {
+      "title": "‘제5회 중부광역신문 신춘문예 공모’ 양순승 씨 ‘에러의 방식’ 당선 - 충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlZWRuZkw3MjlmUTF0aTVINXh2cTV6bnotSElGeVZXRGx3ZWh5WGtUZmtmRjdUSllOX0UwNXpReEIyVXFpVHZyY1pPRjRTRks2eWQ5VWN4Q1lFSnRsVlVsWU1OYk9kSlJUeXpHQ2F5d1ZDZjQ?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-31"
+    },
+    {
+      "title": "문학시선 작가회, 2027 신춘문예 작품 공모…새로운 문학 인재 발굴 - 코리아이글뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hUDBpLU8yNGRMbTRBNWUyMDZnT2dJNHdBUzVJTTF2eldSNEdQLUh5Tk5BUDRjS3N1cHBzRXd0WnZZM0RTTVdtNFZPejByd3d6djlRQVNON00zLTdGWURXUU1GQ1NpMF9qNkhQM3A4cDFGa0U?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-30"
+    },
+    {
+      "title": "한국NGO신문 창사 25주년 기념, 2027년 제11회 신춘문예 시(詩) 공모 - 한국NGO신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HNGlZbU1LWl9OQmU4Wnl3bEMzMXJMN21ENkRtNVB6S1VmdmVoYkloeEVoS3dzak5LZFVSa1NDYS1HWWRvbmFaNjNqVDJudGEwWFlLWXN5dHdHTXUtbmZLT1pjOUozNDhh?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-30"
+    },
+    {
       "title": "문학시선 작가회, 「2027 문학시선 신춘문예」 작품 공모 - 강원경제신문",
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5YaEFZT2JfUTZWMnkyT18yLTB1T3pobGNLNEpRdTJwOXEtLXM1eTZERXZ4VnlEcXUxaEJlU2VZYw?oc=5",
       "topic": "신춘문예 공고",
       "posted": "2026-12-30"
     },
     {
+      "title": "한국창작스토리작가협회, ‘K-Novel 제6회 대한민국 창작소설 공모대전’ 개최 - 경인뷰",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTJ3M0JZaUVLMm51OHFBNElrOGpPZXR3aEZTZ3VyT1M3NmtsRjhhV1lVVW1CZVdzT1ZkN29faGw2LVlVQmw1aXdENUNCeTVjSEpobUdlUHFfR2gtcW8yRlhTcTlWaXQzd3k4ajBrdW5vUDJ0ZF8tU1RGd0UyUDBTdUxSOV9DOHhnMDlSODI2UXZTUnVtYnVjQkRtUkdPaFNDakRxZnRzZ09XeFpSUVhGMGdHMXpQQQ?oc=5",
+      "topic": "웹소설 공모전",
+      "posted": "2026-12-29"
+    },
+    {
       "title": "‘제2회 싸이언-스토리 시나리오 공모전’ 개최 - 서울Pn",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoUjZKdlB6V3lJT0lLZkZGLWUyMnBHWHBqa2g2bHRUNm9yaVJMbEdyVUt0c1ZuTW1JWVV6Umxtb2FBU1FWcldQOEs3ZnJlbllkRkVaWmdXR3ZidGN4NE00dzc0Sy1qam5KQkpYY2NMV2xaWFBaV2QzME9Raw?oc=5",
       "topic": "시나리오 공모전",
       "posted": "2026-12-29"
-    },
-    {
-      "title": "한국현대문화포럼, 내년 1월 7일 ‘2027년 신춘문예’ 공모 마감 - NSP통신",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XWGZDZ1FZYi1UcC1CUTRza2haT083Tm0yUXk4aEJZSlBVenRJdnFSWF9EQzdXOTN1QXRxNFdWR2FTRlRoaTJaMUtoaVlMM1ljekI2cXNpaDY0WmFjdFlEOA?oc=5",
-      "topic": "신춘문예 공고",
-      "posted": "2026-12-28"
     },
     {
       "title": "일제가 지워버린 첫 신춘문예 당선작 - 조선일보",
@@ -410,12 +428,6 @@
     {
       "title": "LG유플러스, 6G 시나리오 공모전 2관왕 달성 - 더나은미래",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hVE1UbXRWUkZoRlBLNjBQelZad05HTjVwbHpVdVdrNTBFQnUxQXM5ck9TOHNvc3dIZVFqcjhHcDJxNnRtMkhjdmk3WURIZXpuekE?oc=5",
-      "topic": "시나리오 공모전",
-      "posted": "2026-12-11"
-    },
-    {
-      "title": "LG유플러스, 6G 서비스 시나리오 공모전 2관왕 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyS0Z5eUVVeU1abHNNM1BqbWx2SWRqWDJHcUhlMkVpNkFfZ1VOTUUzZ0trUVVFVFNWbHAxNHVxSG1pR0c2LVdyVTM2aVFfQQ?oc=5",
       "topic": "시나리오 공모전",
       "posted": "2026-12-11"
     },
@@ -456,6 +468,12 @@
       "posted": "2026-12-11"
     },
     {
+      "title": "LG유플러스, 6G 시나리오 공모전 2관왕…독거노인·치매환자 안전 해법 제시 - 센머니",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeERMWFFCYl9kZ0QwUzFwemxrWE13M0NiME5ER0x6dEhDMDFad0hoMmd1SldMUW1GMkZ1STdtejYtdGxhUncxRXFDdjQyc0tURDB6Tnc0YU9STTloM2xWZEV0bkg4cDF3WVZWcw?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
       "title": "김임선 작가 장편소설 『흰소』로 제4회 연세-박은관 문학상 수상 - 교수신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtaFRFNmNfNlhUZmRKUWVVdFpPOUktNjNPcnNlWlhHWXZiTUJnTjRDMmFiNVl0QTNmTzlibzF0cnRXb1hqTmphQVZHa09VU2xNeWtZMU8zZk1NM2xCOGtCNy1hNG9PZ28?oc=5",
       "topic": "장편소설 공모",
@@ -480,7 +498,7 @@
       "name": "[뉴스] 신춘문예 공고",
       "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 3,
+      "count": 5,
       "error": null
     },
     {
@@ -501,7 +519,7 @@
       "name": "[뉴스] 웹소설 공모전",
       "url": "https://news.google.com/rss/search?q=%EC%9B%B9%EC%86%8C%EC%84%A4+%EA%B3%B5%EB%AA%A8%EC%A0%84&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
