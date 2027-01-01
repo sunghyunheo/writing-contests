@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T13:09:28.769358+09:00",
-  "generated_kst": "2026-12-31 13:09",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T13:27:18.186549+09:00",
+  "generated_kst": "2027-01-01 13:27",
+  "today": "2027-01-01",
   "imminent_days": 14,
   "totals": {
     "all": 15,
@@ -29,7 +29,7 @@
           "checked": "2026-09-03",
           "origin": "curated",
           "status": "imminent",
-          "dday": 5,
+          "dday": 4,
           "evidence": "직접 확인"
         },
         {
@@ -360,8 +360,20 @@
   ],
   "news": [
     {
-      "title": "‘제5회 중부광역신문 신춘문예 공모’ 양순승 씨 ‘에러의 방식’ 당선 - 충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlZWRuZkw3MjlmUTF0aTVINXh2cTV6bnotSElGeVZXRGx3ZWh5WGtUZmtmRjdUSllOX0UwNXpReEIyVXFpVHZyY1pPRjRTRks2eWQ5VWN4Q1lFSnRsVlVsWU1OYk9kSlJUeXpHQ2F5d1ZDZjQ?oc=5",
+      "title": "[2027 한국일보 신춘문예 동시 당선작] 냉장고 속 설레임 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lMFNxUGtzVXVFX2lubDJwaDdCTWF4Rm9jS2JieDlIN2ZfU2JkS2RXSzktX1VhREZnUWpfTU15VVpqRG1STmkxek0zMngwVFphOEJDeWRabkxWX2cwVlN6TnAzcUZtUlNDeDlVZkwxQWJZa0HSAXNBVV95cUxNZTBTcVBrc1V1RV9pbmwycGg3Qk1heEZvY0tiYng5SDdmX1NiZEtkV0s5LV9VYURGZ1FqX01NeVVaakRtUk5pMXpNMzJ4MFRaYThCQ3lkWm5MVl9nMFZTek5wM3FGbVJTQ3g5VWZMMUFiWWtB?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2027-01-01"
+    },
+    {
+      "title": "[2027 현대경제신문 신춘문예]치밀한 서사·예리한 심리·언어적 패기 빛났다 - 현대경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUElQaFBCeG9pUVRpVHJVV3gta3R4TDVmb0ptTVdTaDl6Z0VDWnk3Z3QxV1VKMVF1MVpxNHU5ejJPeTh5Z3otX1R2WVpWMzdDNk5Mc0xrRC04NVRrR04ybDYtUjR0NGtI0gFrQVVfeXFMTnNoZXczU3pKcFlSeGVkRlFmaFhIY2p6X2dDWktFQU85UEw3My1DNEp5X2JpV3ViMW41RUJYSGFvMVdTaFJCOGF6dVZUSGp0RXlsblNCWmh2Si12MTVvMktRREpzOHZiUFBmRDA?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2027-01-01"
+    },
+    {
+      "title": "[2027 신춘문예] 동화- 이지 씨 당선 소감 - 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTJJNFFSNGwyTHB1VWY0YzlMWkttY3ZranMtZHdjZGtGdHpydkszdTZ4LWtGUl9Qa21xZ0FUeEhIa2U5bUxGTGtTNVBnTTlDaVhlMV9nRzYxLThHdklnN05FOGIzMkZaV05uVXlEdGNEQnFteW8xVEZZWUd4S3o0SHJvTEk5QzZ5a2cw?oc=5",
       "topic": "신춘문예 공고",
       "posted": "2026-12-31"
     },
@@ -372,16 +384,16 @@
       "posted": "2026-12-30"
     },
     {
-      "title": "한국NGO신문 창사 25주년 기념, 2027년 제11회 신춘문예 시(詩) 공모 - 한국NGO신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HNGlZbU1LWl9OQmU4Wnl3bEMzMXJMN21ENkRtNVB6S1VmdmVoYkloeEVoS3dzak5LZFVSa1NDYS1HWWRvbmFaNjNqVDJudGEwWFlLWXN5dHdHTXUtbmZLT1pjOUozNDhh?oc=5",
-      "topic": "신춘문예 공고",
-      "posted": "2026-12-30"
-    },
-    {
       "title": "문학시선 작가회, 「2027 문학시선 신춘문예」 작품 공모 - 강원경제신문",
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5YaEFZT2JfUTZWMnkyT18yLTB1T3pobGNLNEpRdTJwOXEtLXM1eTZERXZ4VnlEcXUxaEJlU2VZYw?oc=5",
       "topic": "신춘문예 공고",
       "posted": "2026-12-30"
+    },
+    {
+      "title": "‘제5회 중부광역신문 신춘문예 공모’ 양순승 씨 ‘에러의 방식’ 당선 - 충남일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlZWRuZkw3MjlmUTF0aTVINXh2cTV6bnotSElGeVZXRGx3ZWh5WGtUZmtmRjdUSllOX0UwNXpReEIyVXFpVHZyY1pPRjRTRks2eWQ5VWN4Q1lFSnRsVlVsWU1OYk9kSlJUeXpHQ2F5d1ZDZjQ?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-29"
     },
     {
       "title": "한국창작스토리작가협회, ‘K-Novel 제6회 대한민국 창작소설 공모대전’ 개최 - 경인뷰",
@@ -394,18 +406,6 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoUjZKdlB6V3lJT0lLZkZGLWUyMnBHWHBqa2g2bHRUNm9yaVJMbEdyVUt0c1ZuTW1JWVV6Umxtb2FBU1FWcldQOEs3ZnJlbllkRkVaWmdXR3ZidGN4NE00dzc0Sy1qam5KQkpYY2NMV2xaWFBaV2QzME9Raw?oc=5",
       "topic": "시나리오 공모전",
       "posted": "2026-12-29"
-    },
-    {
-      "title": "일제가 지워버린 첫 신춘문예 당선작 - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4taWpIZGQtQkJQenlrSXNiRFplSUYtX2djbF82QUtBUXNaWXd6V2pULUJkd3JJZUlzWE9CRXlNZDdhUmZYVVRGYWl6V21VWUV6ZFNzT0pLXzZjTGpidzA4MjJyZEtVMl9EaUppVWVxaFg1ZTBfaDMzTnVR?oc=5",
-      "topic": "신춘문예 공고",
-      "posted": "2026-12-27"
-    },
-    {
-      "title": "문경읍 주민주도‘마을영화제작’시나리오 공모전 시상식 개최 - 전국안전신문",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb2tBTWdCXzV0bXd5Qy1DNFhPdV90X0xqYUtOV1JPLVdUdERBcUx2V3p6MnNwMUFCbjBDR0xQX1FNY2JrQlhrNndhaDdKTVZkSWVQemV3ZFp0ZWFWY05FMTc2ajhEaGFVeHBlb3JZcVd5bldGTTZDYzFJNlE3dzB5VmI4VGdyNUNkR1JYblZwT3JtWUhqdjlpMVR5TlVLYk4yOHRYWTJ5RjFLZVlOTnF6ZFA5UWZzdGp4LWtUNEJtSWpzdjFwVGFUMkIxMUFYYy03cjcwd1pNZFk3RlZyc2c?oc=5",
-      "topic": "시나리오 공모전",
-      "posted": "2026-12-26"
     },
     {
       "title": "2026 대한민국 SF판타지 웹소설 공모전 시상…송탄 작가 대상 - 전자신문",
@@ -424,6 +424,12 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55RjhieTZmMkRJUWszb0xoNEpCY1F6SDY0RloxQ3l3ZXMxd29ZM2lWdTJYdks4cmctWHB3amRTcDgxTVVoOGRvTzJnOGxNZ2lZZDdEVzhWTHhZRU9OS1loRTFMNUtOQzNv?oc=5",
       "topic": "시나리오 공모전",
       "posted": "2026-12-12"
+    },
+    {
+      "title": "LG유플러스, 6G 서비스 시나리오 공모전 2관왕 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyS0Z5eUVVeU1abHNNM1BqbWx2SWRqWDJHcUhlMkVpNkFfZ1VOTUUzZ0trUVVFVFNWbHAxNHVxSG1pR0c2LVdyVTM2aVFfQQ?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
     },
     {
       "title": "LG유플러스, 6G 시나리오 공모전 2관왕 달성 - 더나은미래",
@@ -498,7 +504,7 @@
       "name": "[뉴스] 신춘문예 공고",
       "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
