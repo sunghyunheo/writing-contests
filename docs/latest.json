@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T13:27:18.186549+09:00",
-  "generated_kst": "2027-01-01 13:27",
-  "today": "2027-01-01",
+  "generated_at": "2027-01-02T12:56:08.204968+09:00",
+  "generated_kst": "2027-01-02 12:56",
+  "today": "2027-01-02",
   "imminent_days": 14,
   "totals": {
     "all": 15,
@@ -29,7 +29,7 @@
           "checked": "2026-09-03",
           "origin": "curated",
           "status": "imminent",
-          "dday": 4,
+          "dday": 3,
           "evidence": "직접 확인"
         },
         {
@@ -360,20 +360,14 @@
   ],
   "news": [
     {
-      "title": "[2027 한국일보 신춘문예 동시 당선작] 냉장고 속 설레임 - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lMFNxUGtzVXVFX2lubDJwaDdCTWF4Rm9jS2JieDlIN2ZfU2JkS2RXSzktX1VhREZnUWpfTU15VVpqRG1STmkxek0zMngwVFphOEJDeWRabkxWX2cwVlN6TnAzcUZtUlNDeDlVZkwxQWJZa0HSAXNBVV95cUxNZTBTcVBrc1V1RV9pbmwycGg3Qk1heEZvY0tiYng5SDdmX1NiZEtkV0s5LV9VYURGZ1FqX01NeVVaakRtUk5pMXpNMzJ4MFRaYThCQ3lkWm5MVl9nMFZTek5wM3FGbVJTQ3g5VWZMMUFiWWtB?oc=5",
-      "topic": "신춘문예 공고",
-      "posted": "2027-01-01"
-    },
-    {
-      "title": "[2027 현대경제신문 신춘문예]치밀한 서사·예리한 심리·언어적 패기 빛났다 - 현대경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUElQaFBCeG9pUVRpVHJVV3gta3R4TDVmb0ptTVdTaDl6Z0VDWnk3Z3QxV1VKMVF1MVpxNHU5ejJPeTh5Z3otX1R2WVpWMzdDNk5Mc0xrRC04NVRrR04ybDYtUjR0NGtI0gFrQVVfeXFMTnNoZXczU3pKcFlSeGVkRlFmaFhIY2p6X2dDWktFQU85UEw3My1DNEp5X2JpV3ViMW41RUJYSGFvMVdTaFJCOGF6dVZUSGp0RXlsblNCWmh2Si12MTVvMktRREpzOHZiUFBmRDA?oc=5",
-      "topic": "신춘문예 공고",
-      "posted": "2027-01-01"
-    },
-    {
       "title": "[2027 신춘문예] 동화- 이지 씨 당선 소감 - 국제신문",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTJJNFFSNGwyTHB1VWY0YzlMWkttY3ZranMtZHdjZGtGdHpydkszdTZ4LWtGUl9Qa21xZ0FUeEhIa2U5bUxGTGtTNVBnTTlDaVhlMV9nRzYxLThHdklnN05FOGIzMkZaV05uVXlEdGNEQnFteW8xVEZZWUd4S3o0SHJvTEk5QzZ5a2cw?oc=5",
+      "topic": "신춘문예 공고",
+      "posted": "2026-12-31"
+    },
+    {
+      "title": "2027년 신춘문예 당선작 모음 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fdXJvV0prWWp5QUhPaXRJbnpJX3cwMlZWOU14c21mRU4wdXJzdWhETDZnWE9MNVNlTl9faEE4Q2dDOE51M3RUWGh1U2ktTERTTmJ3?oc=5",
       "topic": "신춘문예 공고",
       "posted": "2026-12-31"
     },
@@ -450,12 +444,6 @@
       "posted": "2026-12-11"
     },
     {
-      "title": "LGU+, 6G 시나리오 공모전 2관왕 달성·연말 ‘플러스 위크’ 운영 - 여성소비자신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40M2xuVFVCMDJFMUFSZW5wQnZpSUZ3MnlVeEtlTFhhSTQzZklKcjNfMGUyZWFtU2VaLV84eXRRR2VNMUx2WUpjQVRlTndBX1k1LTNIamxucUtacG96Q3lNQXRzV0lSR0E?oc=5",
-      "topic": "시나리오 공모전",
-      "posted": "2026-12-11"
-    },
-    {
       "title": "[통신 풍향계] LGU+ '6G 서비스 시나리오 공모전' 2관왕-'플러스 위크' 운영·방미통위 '정보무결성 강화 국제 컨퍼런스' 개최·코바코 '한·중 광고 데이터 신뢰성 세미나'·ETRI '도약 프로그램'으로 중소기업 기술난제 해결 - 뉴스웍스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JRkFRcWNram9NaEJ3QlY4RzdSckdUVklBXzQtbzd4NDlsMXQtRzRjckx2Ui1YVGF0TVF5V29CSm5NZnRJRzZ5Rk54UXVqLW15dmt6bmhXS2JZN09laUUyV0tmbFMzNHhqWGJoUHowMNIBc0FVX3lxTE1xcEdvT3VMelVCS2FpbDJUZE1aRXJ4OFJ3ZkUtX3JqRElOcmh5ekN3NHdzbGVWSGVEX2FKQjROMV9nbm5tY0xQaDdpRGhaQ2gtZTlTWTlpWmkyZzc0WWdtN3UzZkxSaHpkUmpEQ1I3V3ZucEk?oc=5",
       "topic": "시나리오 공모전",
@@ -474,8 +462,14 @@
       "posted": "2026-12-11"
     },
     {
-      "title": "LG유플러스, 6G 시나리오 공모전 2관왕…독거노인·치매환자 안전 해법 제시 - 센머니",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeERMWFFCYl9kZ0QwUzFwemxrWE13M0NiME5ER0x6dEhDMDFad0hoMmd1SldMUW1GMkZ1STdtejYtdGxhUncxRXFDdjQyc0tURDB6Tnc0YU9STTloM2xWZEV0bkg4cDF3WVZWcw?oc=5",
+      "title": "LGU+, '6G 서비스 시나리오 공모전' 대상·우수상···현재와 미래의 '생활안전서비스' - 글로벌E",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZi1hSHFyazFrb21PMUNXMVYySDl2WF9mZXo1RXhVQlBLbUZTdFByemhLNUtMRkhKUlhMX3I1LW1Od2hkV1l6TDhEZm1XTHhRVTA0TEdJNm1KNU1wdHkycFcxa3RzY1FPVjQw0gFvQVVfeXFMTmlqbTFrNWhRckxMbjlLWDRuMHpqdWNrdi1SdHRFVktZZHVKWEtmLTBHTG9LeWVRTDEtTU0yQTJnVjR3T2hFZk9iUmk0aHN2TUpJeXpWT09PSnZ3N2FCQWdUM3VrSmtpTGtYMFI5Z1hn?oc=5",
+      "topic": "시나리오 공모전",
+      "posted": "2026-12-11"
+    },
+    {
+      "title": "LG유플러스, 과기부 주최 '6G 시나리오 공모전' 2관왕 수상…생활 안전 서비스 등 - 컨슈머타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zbDFCeGs1YUU5YVRLVHdaNk1XSTF3QUVFSm1jd1RRUkh3RHc0XzhKUE9tYTU0R0xpV3RvY1FmTURHaEhXcjZDM25tQ1AwanNQV2w2Z3FpQWkyc2JvZkUxTFM2a2xzS0Vwenc?oc=5",
       "topic": "시나리오 공모전",
       "posted": "2026-12-11"
     },
@@ -504,7 +498,7 @@
       "name": "[뉴스] 신춘문예 공고",
       "url": "https://news.google.com/rss/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88+%EA%B3%B5%EB%AA%A8&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
